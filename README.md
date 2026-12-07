@@ -1,4 +1,3 @@
-<h1><strong>King Yusuf Is Here</strong></h1>
 <!--START_SECTION:waka-->
 
 ```txt
@@ -10,6 +9,3 @@ TeX              33 hrs 12 mins        ⣶⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀�
 ```
 
 <!--END_SECTION:waka-->
-
-
-<h1>Just One Word: "F*ck Micro***</h1>
